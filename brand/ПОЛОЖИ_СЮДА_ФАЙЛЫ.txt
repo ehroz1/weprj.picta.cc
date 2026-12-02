@@ -1,0 +1,31 @@
+Файлы бренда. После замены любого из них запусти в терминале:
+
+    python3 build.py
+
+Имена важны — сборщик ищет именно их:
+
+    fonts/title.ttf      шрифт заголовков — Raleway ExtraBold, можно .otf/.woff2
+    fonts/display.ttf    акцентные заголовки рубрик — Raleway Black
+    fonts/body.ttf       основной текст — Raleway Regular
+    fonts/body-italic.ttf, body-bold.ttf, body-bold-italic.ttf — Raleway Italic,
+                         Bold, Bold Italic (жирный и курсив внутри текста)
+    fonts/OFL.txt        лицензия Raleway (SIL OFL)
+
+    logo.svg             логотип «WE / weproject.media» — БЕЛЫЙ знак (вектор; подойдёт и PNG
+                         с прозрачным фоном под именем logo.png — тогда svg убрать).
+                         Чёрная версия для белых карточек получается сама.
+    logo-black-original.svg  исходник логотипа (чёрный), сборкой не используется
+    photo-stack.png      стопка фотографий из макета «Любимые места»
+                         (на неё сверху ставится фото с карточки)
+
+    pwa-icon.svg         значок приложения (вкладка браузера, экран «Домой»)
+    pwa-icon-180.png     он же в PNG для iPhone
+
+    icons/*.svg          иконки интерфейса — Phosphor Icons (Bold), MIT
+
+Форматы: логотип — PNG, WebP или SVG. Шрифты — TTF, OTF или WOFF2.
+
+Шрифты и логотип можно не пересобирая загрузить прямо в приложении
+(редактор → вкладка «Настройки»), но так они сохранятся только в этом
+браузере. Чтобы у всех коллег было одинаково — положи файлы сюда и
+пересобери.
